@@ -1,29 +1,21 @@
-# VirtualBox Guest Additions Installer (Probado en Ubuntu Server)
+# VirtualBox Guest Additions Installer (Probado en Ubuntu server))
 
-Este proyecto contiene un script automatizado para instalar **VirtualBox Guest Additions** en máquinas virtuales **Debian**. 
+Instrucciones para poder tener carpetas comoartidas en una VM.
+
 Permite activar:
 
 - Carpetas compartidas 
-- Portapapeles bidireccional 
 - Acceder a carpetas compartidas sin usar 'sudo'
 
 ---
 
 ## Requisitos
 
-### En el sistema anfitrión (tu PC con VirtualBox):
-- VirtualBox instalado 
-- ISO de Guest Additions (VirtualBox la descarga automáticamente). Si no descarga automaticamente, mas abajo hay solucion.
-
-### En la máquina virtual:
-- Distribuciones Debian
-- Acceso a internet 
-
+- VirtualBox instalado
+ 
 ---
 
 ##  1. Configuración necesaria en VirtualBox
-
-Antes de usar el script, debes configurar la VM correctamente.
 
 ### **A) Carpetas compartidas**
 1. Apaga la VM. 
@@ -33,8 +25,8 @@ Antes de usar el script, debes configurar la VM correctamente.
    - **Ruta**: carpeta de tu PC 
    - **Nombre**: ejemplo: 'github' 
 5. Marca: 
-   ✔️ **Automontar** 
-   ✔️ **Hacer permanente**
+    **Automontar** 
+    **Hacer permanente**
 
 La carpeta se montará en:
 /media/sf_NOMBRE
@@ -63,9 +55,8 @@ Si no se descarga automaticamente, despues explico como desacrgarlo
 ### A)
 **Aqui vemos la version que tenemos de VB en nuestro ordenador**
 	
-
-	bash 
-	virtualbox --help
+    bash 
+	 virtualbox --help
 
 
 **Descargamos la ISO VBox Guest Adittions**

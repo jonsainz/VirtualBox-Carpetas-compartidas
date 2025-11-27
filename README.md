@@ -41,7 +41,7 @@ En el menú superior:
 VirtualBox puede pedir descargar la ISO:
 → Acepta.
 
-Si no se descarga automaticamente, despues explico como desacrgarlo
+Si no se descarga automaticamente, solucion mas adelante.
 
 ## 2. Instalacion de paquetes y dependencias
 
